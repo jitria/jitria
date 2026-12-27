@@ -1,4 +1,13 @@
 ## Hi, I'm jitria
+
+**Experience**
+
+- **MegazoneCloud, Halo Unit** — Wiz SE (joined October 6, 2026)
+
+**Certification**
+
+- **Engineer Information Processing (정보처리기사)** — HRD Korea, December 2026
+
 Cloud-native engineer focused on **SRE**, **Observability**, and **Kernel-level Networking** in Kubernetes environments.
 I build eBPF-based systems that provide deep visibility into network traffic and container behavior across distributed services with minimal overhead.
 Member of **[BoanLab](https://boanlab.com)** @ Dankook University
